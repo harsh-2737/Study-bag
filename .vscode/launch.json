@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Study Bag Backend",
+            "request": "launch",
+            "mainClass": "com.studybag.backend.BackendApplication",
+            "projectName": "backend",
+            "env": {
+                "B2_KEY_ID": "0054fad6b997fc10000000002",
+                "B2_APPLICATION_KEY": "K0050sgyyaBP/+GFxyvkwq8Kl/HwVDs"
+            }
+        }
+    ]
+}
